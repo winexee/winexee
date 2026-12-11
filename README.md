@@ -31,7 +31,6 @@ I build security-focused Linux desktop tools, contribute Turkish localizations t
 | **Operating Systems** | Ubuntu, Ubuntu Server, Debian, Debian Server, Windows 11 + WSL 2 |
 | **Systems & Sandboxing** | Linux Namespaces, RootFS, KVM/QEMU, `systemd`, Packaging (`.deb` / PPA) |
 | **Languages & Tooling** | Rust, Python, Bash, GTK3, GitHub Actions (Multi-Distro CI), Poedit |
-| **Hardware & Lab** | Main Workstation (Ubuntu / Win11 Dual-Boot) + Dedicated Debian CLI Home Server |
 
 ---
 
