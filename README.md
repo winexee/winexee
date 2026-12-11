@@ -7,6 +7,9 @@ I build security-focused Linux desktop tools, contribute Turkish localizations t
 [![Ubuntu](https://img.shields.io/badge/Ubuntu-Contributor-E95420?style=flat-square&logo=ubuntu&logoColor=white)](https://launchpad.net/~winexe)
 [![Launchpad](https://img.shields.io/badge/Launchpad-lp--l10n--tr-F8C300?style=flat-square&logo=canonical&logoColor=black)](https://launchpad.net/~winexe)
 [![License](https://img.shields.io/badge/Open_Source-Linux_First-2EA44F?style=flat-square&logo=linux&logoColor=white)](https://github.com/winexee)
+[![Ubuntu TR](https://img.shields.io/badge/Ubuntu_Turkey-Member-E95420?style=flat-square&logo=ubuntu&logoColor=white)](https://launchpad.net/~ubuntu-tr)
+[![Debian](https://img.shields.io/badge/Debian-Linux-A81D33?style=flat-square&logo=debian&logoColor=white)](https://www.debian.org/)
+[![Snapcraft](https://img.shields.io/badge/Snapcraft-SafeBox-82BEA0?style=flat-square&logo=snapcraft&logoColor=white)](https://snapcraft.io/safebox)
 
 ---
 
